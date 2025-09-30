@@ -1,0 +1,16 @@
+# Visual Studio cache
+.vs/
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# vscode settings
+.vscode/
+
+# local config
+appsettings.Development.json
